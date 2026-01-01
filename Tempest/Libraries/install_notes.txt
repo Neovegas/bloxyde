@@ -1,0 +1,5 @@
+tout est compilés avec shared_lib desactivé
+
+
+note pour assimp :
+- aussi compiler zlib/contrib et la linker 
